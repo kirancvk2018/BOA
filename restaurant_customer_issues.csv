@@ -1,0 +1,201 @@
+Customer_Name,Issue_Type,Description,Rating,Resolution_Status
+Customer_148,Seating Issues,Customer reported seating issues issue.,1,Pending
+Customer_149,Prices,Customer reported prices issue.,2,Pending
+Customer_11,Food Quality,Customer reported food quality issue.,1,Resolved
+Customer_34,Ambience,Customer reported ambience issue.,1,Pending
+Customer_137,Lack of Drink Options,Customer reported lack of drink options issue.,4,Pending
+Customer_153,Service,Customer reported service issue.,1,In Progress
+Customer_159,Seating Issues,Customer reported seating issues issue.,1,In Progress
+Customer_119,Prices,Customer reported prices issue.,4,In Progress
+Customer_48,Staff Behavior,Customer reported staff behavior issue.,5,Resolved
+Customer_136,Ambience,Customer reported ambience issue.,3,In Progress
+Customer_55,Ambience,Customer reported ambience issue.,4,In Progress
+Customer_145,Food Quality,Customer reported food quality issue.,2,Pending
+Customer_78,Staff Behavior,Customer reported staff behavior issue.,1,In Progress
+Customer_113,Staff Behavior,Customer reported staff behavior issue.,3,In Progress
+Customer_93,Service,Customer reported service issue.,2,In Progress
+Customer_28,Lack of Variety,Customer reported lack of variety issue.,5,Pending
+Customer_74,Lack of Variety,Customer reported lack of variety issue.,1,Resolved
+Customer_53,Staff Behavior,Customer reported staff behavior issue.,1,Resolved
+Customer_113,Food Quality,Customer reported food quality issue.,5,Resolved
+Customer_27,Seating Issues,Customer reported seating issues issue.,2,Resolved
+Customer_47,Prices,Customer reported prices issue.,2,Resolved
+Customer_42,Lack of Variety,Customer reported lack of variety issue.,1,Resolved
+Customer_105,Food Quality,Customer reported food quality issue.,2,Pending
+Customer_142,Food Quality,Customer reported food quality issue.,5,In Progress
+Customer_74,Ambience,Customer reported ambience issue.,5,In Progress
+Customer_79,Lack of Variety,Customer reported lack of variety issue.,4,In Progress
+Customer_196,Lack of Variety,Customer reported lack of variety issue.,4,Resolved
+Customer_45,Seating Issues,Customer reported seating issues issue.,5,Resolved
+Customer_101,Ambience,Customer reported ambience issue.,1,Pending
+Customer_107,Food Quality,Customer reported food quality issue.,5,Resolved
+Customer_88,Lack of Drink Options,Customer reported lack of drink options issue.,4,Resolved
+Customer_59,Service,Customer reported service issue.,5,In Progress
+Customer_59,Lack of Drink Options,Customer reported lack of drink options issue.,1,In Progress
+Customer_178,Staff Behavior,Customer reported staff behavior issue.,5,Pending
+Customer_104,Seating Issues,Customer reported seating issues issue.,5,Resolved
+Customer_181,Food Quality,Customer reported food quality issue.,5,Pending
+Customer_41,Food Quality,Customer reported food quality issue.,1,Resolved
+Customer_98,Food Quality,Customer reported food quality issue.,3,In Progress
+Customer_185,Ambience,Customer reported ambience issue.,2,Resolved
+Customer_176,Lack of Variety,Customer reported lack of variety issue.,1,Pending
+Customer_122,Lack of Variety,Customer reported lack of variety issue.,5,Resolved
+Customer_143,Seating Issues,Customer reported seating issues issue.,2,Resolved
+Customer_173,Food Quality,Customer reported food quality issue.,3,Pending
+Customer_98,Staff Behavior,Customer reported staff behavior issue.,3,In Progress
+Customer_55,Staff Behavior,Customer reported staff behavior issue.,2,In Progress
+Customer_179,Food Quality,Customer reported food quality issue.,3,Pending
+Customer_102,Prices,Customer reported prices issue.,5,In Progress
+Customer_129,Ambience,Customer reported ambience issue.,1,In Progress
+Customer_79,Lack of Variety,Customer reported lack of variety issue.,2,Pending
+Customer_131,Seating Issues,Customer reported seating issues issue.,4,Resolved
+Customer_133,Staff Behavior,Customer reported staff behavior issue.,5,Pending
+Customer_36,Ambience,Customer reported ambience issue.,5,In Progress
+Customer_16,Service,Customer reported service issue.,5,In Progress
+Customer_141,Service,Customer reported service issue.,3,In Progress
+Customer_68,Food Quality,Customer reported food quality issue.,1,In Progress
+Customer_34,Lack of Drink Options,Customer reported lack of drink options issue.,2,In Progress
+Customer_56,Lack of Variety,Customer reported lack of variety issue.,3,In Progress
+Customer_10,Lack of Variety,Customer reported lack of variety issue.,5,In Progress
+Customer_20,Service,Customer reported service issue.,3,In Progress
+Customer_46,Prices,Customer reported prices issue.,4,In Progress
+Customer_9,Seating Issues,Customer reported seating issues issue.,1,Resolved
+Customer_93,Staff Behavior,Customer reported staff behavior issue.,4,Pending
+Customer_106,Service,Customer reported service issue.,3,Pending
+Customer_197,Staff Behavior,Customer reported staff behavior issue.,1,Pending
+Customer_80,Seating Issues,Customer reported seating issues issue.,4,In Progress
+Customer_130,Service,Customer reported service issue.,1,In Progress
+Customer_128,Staff Behavior,Customer reported staff behavior issue.,5,Pending
+Customer_73,Lack of Variety,Customer reported lack of variety issue.,4,Resolved
+Customer_32,Service,Customer reported service issue.,5,Pending
+Customer_134,Prices,Customer reported prices issue.,5,Pending
+Customer_45,Lack of Drink Options,Customer reported lack of drink options issue.,5,Resolved
+Customer_79,Prices,Customer reported prices issue.,5,Resolved
+Customer_3,Seating Issues,Customer reported seating issues issue.,1,In Progress
+Customer_158,Seating Issues,Customer reported seating issues issue.,3,Pending
+Customer_184,Food Quality,Customer reported food quality issue.,1,Pending
+Customer_96,Prices,Customer reported prices issue.,4,Resolved
+Customer_170,Prices,Customer reported prices issue.,1,In Progress
+Customer_64,Lack of Variety,Customer reported lack of variety issue.,3,Pending
+Customer_171,Service,Customer reported service issue.,5,In Progress
+Customer_11,Lack of Drink Options,Customer reported lack of drink options issue.,5,Pending
+Customer_139,Prices,Customer reported prices issue.,1,Resolved
+Customer_7,Food Quality,Customer reported food quality issue.,2,Pending
+Customer_161,Seating Issues,Customer reported seating issues issue.,3,Pending
+Customer_132,Prices,Customer reported prices issue.,2,Resolved
+Customer_106,Staff Behavior,Customer reported staff behavior issue.,5,Resolved
+Customer_93,Lack of Drink Options,Customer reported lack of drink options issue.,5,Pending
+Customer_96,Lack of Variety,Customer reported lack of variety issue.,3,Pending
+Customer_76,Lack of Variety,Customer reported lack of variety issue.,1,Resolved
+Customer_158,Staff Behavior,Customer reported staff behavior issue.,3,In Progress
+Customer_101,Ambience,Customer reported ambience issue.,1,Pending
+Customer_92,Prices,Customer reported prices issue.,2,In Progress
+Customer_140,Lack of Variety,Customer reported lack of variety issue.,1,Pending
+Customer_69,Food Quality,Customer reported food quality issue.,1,Pending
+Customer_183,Lack of Variety,Customer reported lack of variety issue.,4,Pending
+Customer_102,Prices,Customer reported prices issue.,5,Pending
+Customer_114,Food Quality,Customer reported food quality issue.,1,In Progress
+Customer_28,Staff Behavior,Customer reported staff behavior issue.,1,In Progress
+Customer_43,Seating Issues,Customer reported seating issues issue.,3,Resolved
+Customer_112,Lack of Variety,Customer reported lack of variety issue.,5,In Progress
+Customer_66,Ambience,Customer reported ambience issue.,1,Pending
+Customer_25,Seating Issues,Customer reported seating issues issue.,2,In Progress
+Customer_191,Lack of Variety,Customer reported lack of variety issue.,5,Resolved
+Customer_172,Prices,Customer reported prices issue.,5,In Progress
+Customer_85,Lack of Variety,Customer reported lack of variety issue.,4,In Progress
+Customer_78,Prices,Customer reported prices issue.,1,Resolved
+Customer_189,Ambience,Customer reported ambience issue.,4,In Progress
+Customer_58,Food Quality,Customer reported food quality issue.,3,In Progress
+Customer_124,Seating Issues,Customer reported seating issues issue.,2,Pending
+Customer_145,Staff Behavior,Customer reported staff behavior issue.,5,Pending
+Customer_190,Ambience,Customer reported ambience issue.,4,Pending
+Customer_195,Seating Issues,Customer reported seating issues issue.,5,Pending
+Customer_7,Prices,Customer reported prices issue.,1,In Progress
+Customer_82,Food Quality,Customer reported food quality issue.,5,Resolved
+Customer_176,Prices,Customer reported prices issue.,3,In Progress
+Customer_31,Seating Issues,Customer reported seating issues issue.,3,In Progress
+Customer_48,Seating Issues,Customer reported seating issues issue.,4,In Progress
+Customer_131,Ambience,Customer reported ambience issue.,2,In Progress
+Customer_186,Food Quality,Customer reported food quality issue.,3,Resolved
+Customer_163,Prices,Customer reported prices issue.,1,Pending
+Customer_13,Lack of Drink Options,Customer reported lack of drink options issue.,4,In Progress
+Customer_113,Seating Issues,Customer reported seating issues issue.,2,In Progress
+Customer_130,Staff Behavior,Customer reported staff behavior issue.,4,Pending
+Customer_89,Ambience,Customer reported ambience issue.,4,In Progress
+Customer_36,Lack of Variety,Customer reported lack of variety issue.,1,In Progress
+Customer_45,Lack of Drink Options,Customer reported lack of drink options issue.,4,Pending
+Customer_134,Seating Issues,Customer reported seating issues issue.,2,Pending
+Customer_50,Lack of Drink Options,Customer reported lack of drink options issue.,2,Pending
+Customer_82,Food Quality,Customer reported food quality issue.,2,Resolved
+Customer_131,Staff Behavior,Customer reported staff behavior issue.,4,Pending
+Customer_185,Lack of Drink Options,Customer reported lack of drink options issue.,3,Pending
+Customer_97,Seating Issues,Customer reported seating issues issue.,4,Pending
+Customer_165,Staff Behavior,Customer reported staff behavior issue.,3,In Progress
+Customer_175,Staff Behavior,Customer reported staff behavior issue.,2,Pending
+Customer_156,Prices,Customer reported prices issue.,1,In Progress
+Customer_39,Staff Behavior,Customer reported staff behavior issue.,3,Pending
+Customer_24,Food Quality,Customer reported food quality issue.,2,Pending
+Customer_125,Lack of Variety,Customer reported lack of variety issue.,4,Resolved
+Customer_95,Lack of Drink Options,Customer reported lack of drink options issue.,4,Pending
+Customer_39,Lack of Variety,Customer reported lack of variety issue.,3,In Progress
+Customer_34,Service,Customer reported service issue.,2,Resolved
+Customer_110,Lack of Variety,Customer reported lack of variety issue.,2,In Progress
+Customer_28,Service,Customer reported service issue.,4,In Progress
+Customer_193,Ambience,Customer reported ambience issue.,5,Resolved
+Customer_53,Lack of Variety,Customer reported lack of variety issue.,3,In Progress
+Customer_175,Service,Customer reported service issue.,2,In Progress
+Customer_128,Service,Customer reported service issue.,3,In Progress
+Customer_58,Prices,Customer reported prices issue.,1,Pending
+Customer_68,Service,Customer reported service issue.,5,Resolved
+Customer_20,Lack of Variety,Customer reported lack of variety issue.,2,Pending
+Customer_193,Prices,Customer reported prices issue.,2,Pending
+Customer_62,Food Quality,Customer reported food quality issue.,3,In Progress
+Customer_175,Ambience,Customer reported ambience issue.,5,Pending
+Customer_151,Lack of Drink Options,Customer reported lack of drink options issue.,5,Pending
+Customer_111,Ambience,Customer reported ambience issue.,2,Resolved
+Customer_33,Ambience,Customer reported ambience issue.,2,Resolved
+Customer_184,Lack of Variety,Customer reported lack of variety issue.,2,In Progress
+Customer_172,Prices,Customer reported prices issue.,1,Resolved
+Customer_115,Lack of Variety,Customer reported lack of variety issue.,1,Resolved
+Customer_70,Service,Customer reported service issue.,1,In Progress
+Customer_42,Service,Customer reported service issue.,4,Pending
+Customer_34,Seating Issues,Customer reported seating issues issue.,4,Pending
+Customer_101,Service,Customer reported service issue.,4,In Progress
+Customer_15,Lack of Drink Options,Customer reported lack of drink options issue.,2,Resolved
+Customer_185,Seating Issues,Customer reported seating issues issue.,3,Resolved
+Customer_22,Lack of Variety,Customer reported lack of variety issue.,4,Pending
+Customer_173,Seating Issues,Customer reported seating issues issue.,4,Pending
+Customer_98,Lack of Variety,Customer reported lack of variety issue.,3,Pending
+Customer_97,Staff Behavior,Customer reported staff behavior issue.,5,Resolved
+Customer_64,Lack of Drink Options,Customer reported lack of drink options issue.,5,In Progress
+Customer_147,Staff Behavior,Customer reported staff behavior issue.,1,Pending
+Customer_88,Food Quality,Customer reported food quality issue.,2,Resolved
+Customer_167,Staff Behavior,Customer reported staff behavior issue.,4,Resolved
+Customer_63,Lack of Drink Options,Customer reported lack of drink options issue.,5,Pending
+Customer_172,Staff Behavior,Customer reported staff behavior issue.,2,In Progress
+Customer_56,Lack of Drink Options,Customer reported lack of drink options issue.,3,Resolved
+Customer_84,Lack of Variety,Customer reported lack of variety issue.,3,Resolved
+Customer_199,Service,Customer reported service issue.,5,Pending
+Customer_197,Ambience,Customer reported ambience issue.,4,Pending
+Customer_24,Prices,Customer reported prices issue.,4,In Progress
+Customer_2,Ambience,Customer reported ambience issue.,4,Pending
+Customer_174,Prices,Customer reported prices issue.,2,Resolved
+Customer_158,Food Quality,Customer reported food quality issue.,2,In Progress
+Customer_10,Food Quality,Customer reported food quality issue.,1,In Progress
+Customer_118,Seating Issues,Customer reported seating issues issue.,3,Resolved
+Customer_157,Prices,Customer reported prices issue.,2,Pending
+Customer_178,Food Quality,Customer reported food quality issue.,1,Pending
+Customer_177,Lack of Variety,Customer reported lack of variety issue.,5,Pending
+Customer_88,Seating Issues,Customer reported seating issues issue.,3,In Progress
+Customer_80,Staff Behavior,Customer reported staff behavior issue.,4,Pending
+Customer_34,Lack of Variety,Customer reported lack of variety issue.,2,Resolved
+Customer_162,Food Quality,Customer reported food quality issue.,4,Pending
+Customer_69,Service,Customer reported service issue.,2,Resolved
+Customer_98,Ambience,Customer reported ambience issue.,1,Resolved
+Customer_54,Seating Issues,Customer reported seating issues issue.,1,Pending
+Customer_29,Lack of Drink Options,Customer reported lack of drink options issue.,1,Resolved
+Customer_111,Service,Customer reported service issue.,4,In Progress
+Customer_109,Staff Behavior,Customer reported staff behavior issue.,2,Resolved
+Customer_142,Food Quality,Customer reported food quality issue.,5,In Progress
+Customer_100,Staff Behavior,Customer reported staff behavior issue.,2,Resolved
+Customer_35,Service,Customer reported service issue.,5,Resolved
